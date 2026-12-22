@@ -1,5 +1,4 @@
 # GRC Engineering Labs
-
 Hands-on labs I built to practice GRC engineering: writing controls as code, proving they work, and capturing evidence an assessor could use.
 
 Every lab has an `evidence/` folder with the raw output that shows the control working. Anyone can open this repo in a GitHub Codespace and get the same tools I used.

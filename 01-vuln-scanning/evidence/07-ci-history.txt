@@ -1,0 +1,4 @@
+completed	success	updated from alpine 22 to 26 to avoid critical vulnerability CVE-2026…	container-scan	main	push	53009864576	2026-12-31T17:37:50Z
+completed	failure	fix: return to a current Alpine base and non-root user to clear criti…	container-scan	main	push	52879227084	2026-12-31T01:31:28Z
+completed	failure	test: switch to end-of-life node:14 to prove the gate blocks critical…	container-scan	main	push	52841033141	2026-12-30T21:12:46Z
+completed	failure	ci: add container scan gate that fails on critical CVEs (RA-5, SA-11,…	container-scan	main	push	52838823399	2026-12-30T20:59:35Z
